@@ -1,6 +1,6 @@
-#Front Axle
+# Front Axle
 
-##Dismounting
+## Dismounting
 
 1. Switch on front axle drive, and rear differential lock.
 2. Unhinge doorsprings and tie doors to front, switch off main switch.
@@ -38,7 +38,7 @@ pad, supporting tube and support disk.
 21. Remove special tool for tubular shaft support.
 22. Pull out tubular shaft and check toothing in end pieces as to wear.
 
-##Mounting
+## Mounting
 
 Mounting is done in reverse sequence paying attention to following items:
 
@@ -80,7 +80,7 @@ from oil and grease.
 13. Tighten wheel nuts with `200 Nm (20 kpm)`.
 14. Check oil in axle drive, refill, if necessary.
 
-##Disaggregating
+## Disaggregating
 
 1. Drain oil.
 2. Place complete axle on assembling trestle (figure 4).
@@ -111,7 +111,7 @@ press it off (see figure 5, chapter "Rear Axle"). Repeat item 11 also on opposit
 > For complete disaggregating and reassembling of axle drive, axle journal neck and wheel drive see chapters
 "Axle drive - Axle Journal Neck and Wheel Drive".
 
-##Assembling
+## Assembling
 
 Assembling is done in reverse sequence, paying special attention to the following items:
 
@@ -128,7 +128,7 @@ with `250 Nm (25 kpm)`.
 8. Tighten knuckle balls to track rods with `80 Nm (8 kpm)`. Make sure that knuckle ball seat faces are free from oil and
 grease.
 
-##Dismounting the speedometer drive from drag link arm case and remounting (Figure 7)
+## Dismounting the speedometer drive from drag link arm case and remounting (Figure 7)
 
 >TODO: Fig. 7 Sectional view of the speedometer drive
 
@@ -142,14 +142,14 @@ grease.
 8. Helical gear, driving
 9. Compensating shaft
 
-###Dismounting
+### Dismounting
 
 1. Disconnect flexible speedometer shaft.
 2. Scr3ew off extension piece, remove thrust waster and extension shaft.
 3. Drive out pin figure 7/5.
 4. Pull out bearing bush figure 7/2 with helical gear and shaft figure 7/3 from drag link arm case.
 
-###Mounting
+### Mounting
 
 Mounting is done in reverse sequence paying attention to the following items:
 
