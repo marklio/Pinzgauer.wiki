@@ -4,4 +4,4 @@ Welcome to the Pinzgauer wiki!
 These are transcribed repair manuals and other references, done as I've needed them.
 
 # Sections:
-* [F-Front Axle](./F-FrontAxle.md)
+* [[F-Front Axle|F-FrontAxle]]
