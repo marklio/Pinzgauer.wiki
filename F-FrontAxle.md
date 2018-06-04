@@ -3,57 +3,56 @@
 ## Dismounting
 
 1. Switch on front axle drive, and rear differential lock.
->The point here seems to be about preventing mobility?
+>marklio: The point here seems to be about preventing mobility?
 2. Unhinge doorsprings and tie doors to front, switch off main switch.
->This is about getting the doors out of the way. It makes things way easier. I just took them off completely. Switching off the switch is just about making sure things are turned off and safer. You end up touching lots of stuff in the engine compartment, as well as at least one switch that would be hot.
+>marklio: This is about getting the doors out of the way. It makes things way easier. I just took them off completely. Switching off the switch is just about making sure things are turned off and safer. You end up touching lots of stuff in the engine compartment, as well as at least one switch that would be hot.
 3. Remove seats and engine department cover. Screw off lower air guiding sheet from air guiding channel.
->You need the lower air guide off to get to the hydraulics shelf, which must be detached in the next step
+>marklio: You need the lower air guide off to get to the hydraulics shelf, which must be detached in the next step
 4. Screw off brake hose ledge from front axle, lift it with wire from above and fasten it. (Hoses need not be disconnected).
->This is a huge pain. The screws are occluded by the lines. It probably would have been easier to loosen the individual lines. The bracket needs to go up as far as you can without damaging the hydraulic lines. Later, this clearance is helpful. I ran a pipe across the top of the engine compartment and pulled a wire around the bracket and attached to the pipe, then shimmed the pipe with 2x4s to pull up the bracket.
+>marklio: This is a huge pain. The screws are occluded by the lines. It probably would have been easier to loosen the individual lines. The bracket needs to go up as far as you can without damaging the hydraulic lines. Later, this clearance is helpful. I ran a pipe across the top of the engine compartment and pulled a wire around the bracket and attached to the pipe, then shimmed the pipe with 2x4s to pull up the bracket.
 5. Support vehicle with suitable jacks on the cross member or on carrier trube (see figure 1 - stand in broken line).
->I was hesitant about the jack points because I didn't know if that spacer piece that has the points would remain attached to the center tube. Not to worry. There are bolts from the diff side into the tube itself. I also stacked tires under the central tube and put another jack under the tube. Later, you'll disconnect the parking brake cable, so make sure wheels are chocked and it won't roll, even without the parking brake on.
+>marklio: I was hesitant about the jack points because I didn't know if that spacer piece that has the points would remain attached to the center tube. Not to worry. There are bolts from the diff side into the tube itself. I also stacked tires under the central tube and put another jack under the tube. Later, you'll disconnect the parking brake cable, so make sure wheels are chocked and it won't roll, even without the parking brake on.
 
 >TODO: Fig. 1 Jacked-up vehicle - dismounting front axle
 
 6. Screw off output cylinder to front differential lock, disconnect thrust bolt, return spring and sliding sleeve.
 (Close bore evenly with cork or plastic stopper as otherwise oil will leak out).
->This step is important. The locker won't come out without removing these. This did leak a fair amount of fluid. If it is important, a stopper or cork would be nice. I didn't have one. TODO: measure hole to give guidance on the size.
+>marklio: This step is important. The locker won't come out without removing these. This did leak a fair amount of fluid. If it is important, a stopper or cork would be nice. I didn't have one. TODO: measure hole to give guidance on the size.
 7. On opposite side disconnect indicator cable. Detach body-aeration hose, screw off cover, detach connections and twist
 out switch.
-> I didn't detach anything from the cover, but removed it and disconnected the internal wires from the switch. Then, literally stuck a socket (19mm? I don't remember) on the switch and screwed it off. This may leak as well, particularly if you're jacked up at any angle.
+>marklio: I didn't detach anything from the cover, but removed it and disconnected the internal wires from the switch. Then, literally stuck a socket (19mm? I don't remember) on the switch and screwed it off. This may leak as well, particularly if you're jacked up at any angle.
 8. For supporting tubular shaft insert special tool pos. no. 905.3.36.405.2 instead of the switch and tighten it
 (see figure 1, chapter "Rear Axle").
-> I didn't have this tool, so I didn't do this. It's possible that I have a newer central tube with built-in supports. Nothing fell.
+>marklio: I didn't have this tool, so I didn't do this. It's possible that I have a newer central tube with built-in supports. Nothing fell.
 9. Twist out steering damper from body.
-> Nothing special here
 10. Disconnect flexible speedometer shaft.
->The pitch in the thread is fairly fine. I couldn't tell if it was working for a while.
+>marklio: The pitch in the thread is fairly fine. I couldn't tell if it was working for a while.
 11. Screw off cable pulley holder for handbrake on central member.
->There are just 2 bolts into the central member. This pulley will later get in the way as you try to pull the diff out, so I'd recommend getting it out of the way now. I wished I had a shorter set of sockets for this, I had to use a wrench.
+>marklio: There are just 2 bolts into the central member. This pulley will later get in the way as you try to pull the diff out, so I'd recommend getting it out of the way now. I wished I had a shorter set of sockets for this, I had to use a wrench.
 12. Loosen bracket for shift cable of auxiliary gearbox on foot pan and screw off bracket from central member with
 Panhard rod.
->I had to completely remove the bracket to be able to remove the Panhard rod bracket.
+>marklio: I had to completely remove the bracket to be able to remove the Panhard rod bracket.
 13. Pull out cotter, twist off castel nut and press off drag link from steering drop arm with special tool
 pos. no. 905.3.33.502.0 (see figure 5).
->I had the tool, but this looked like a standard tool.
+>marklio: I had the tool, but this looked like a standard tool.
 14. Attach spring compressing device, special tool pos. no. 905.3.31.301.0 (figure 2), lift wheel drive with jack and
 compress spring to about 280 mm.
->Good idea to use the real tool.
+>marklio: Good idea to use the real tool. It works really well.
 
 >TODO: Fig. 2 Attaching the spring compressing device
 
 15. Loosen fastening screws for rebound strap and shock absorber from wheel drive and remove compressed spring.
->I'm not sure why this says to loosen. You have to take them all the way off.
+>marklio: I'm not sure why this says to loosen. You have to take them all the way off.
 16. Disconnect brake hose from wheel drive and catch brake fluid. Repeat 14, 15 and 16 on opposite side.
 17. Support front axle with movable jack.
->I used an ATV jack, which worked well. The whole assembly is slightly front heavy, but it's easy to control.
+>marklio: I used an ATV jack with some wood blocks on the top, which worked well. The whole assembly is slightly front heavy, but it's easy to control.
 18. Twist out fastening screws for platform support from both bumpers and remove together with platform support rubber
 pad, supporting tube and support disk.
->I only removed the bolts. The rest wasn't necessary.
+>marklio: I only removed the bolts. The rest wasn't necessary.
 19. Unscrew cap nuts and hexagon head screws from carrier tube and slowly pull out front axle forward.
->The long reduced-shaft screws are threaded at both ends, so depending on your luck, you may not be able to remove them, which means you have to be more careful when pulling off the diff. They are really hard to get to.
+>marklio: The long reduced-shaft screws are threaded at both ends, so depending on your luck, you may not be able to remove them, which means you have to be more careful when pulling off the diff. They are really hard to get to.
 20. Slowly move the front axle forwards.
->Pay attention to the lifting ring on the top of the diff. Clearance for this and the hydraulic bracket is important, particularly, if the long bolts are still through the diff. The pulley and the Panhard bracket are prone to snags. If nothing is preventing movement, it comes off easily, so if it is difficult, it's probably binding.
+>marklio: Pay attention to the lifting ring on the top of the diff. Clearance for this and the hydraulic bracket is important, particularly, if the long bolts are still through the diff. The pulley and the Panhard bracket are prone to snags. If nothing is preventing movement, it comes off easily, so if it is difficult, it's probably binding.
 21. Remove special tool for tubular shaft support.
 22. Pull out tubular shaft and check toothing in end pieces as to wear.
 
